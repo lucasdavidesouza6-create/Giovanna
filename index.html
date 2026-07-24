@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para a Giovanna ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff6fa8,#ffb6c1);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+.card{
+background:white;
+width:90%;
+max-width:700px;
+padding:40px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 0 30px rgba(0,0,0,.2);
+animation:aparecer 1.5s;
+}
+
+h1{
+color:#ff2f6d;
+font-size:38px;
+margin-bottom:20px;
+}
+
+p{
+font-size:20px;
+line-height:1.8;
+color:#444;
+margin-bottom:15px;
+}
+
+button{
+padding:15px 30px;
+border:none;
+border-radius:50px;
+background:#ff2f6d;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#mensagem{
+display:none;
+margin-top:25px;
+animation:fade 1s;
+}
+
+@keyframes aparecer{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.heart{
+position:absolute;
+color:white;
+font-size:20px;
+animation:cair linear infinite;
+}
+
+@keyframes cair{
+0%{
+transform:translateY(-100px);
+opacity:1;
+}
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>❤️ Para a Giovanna ❤️</h1>
+
+<p>
+Se você abriu esse site, é porque existe uma pessoa que ainda acredita muito em nós.
+</p>
+
+<button onclick="mostrar()">
+Clique aqui
+</button>
+
+<div id="mensagem">
+
+<p>
+Giovanna...
+</p>
+
+<p>
+A gente já errou, já se afastou e já voltou algumas vezes. Eu sei que palavras sozinhas não recuperam a confiança de ninguém.
+</p>
+
+<p>
+Mas mesmo depois de tudo, meu sentimento por você nunca deixou de existir.
+</p>
+
+<p>
+Hoje eu não quero prometer um relacionamento perfeito.
+Quero prometer esforço, maturidade, respeito e atitudes que mostrem que eu posso ser alguém melhor.
+</p>
+
+<p>
+Você sempre foi uma pessoa muito especial para mim.
+E se existir uma chance de escrever uma história diferente da que tivemos até agora, eu quero tentar.
+</p>
+
+<p>
+Sem pressão.
+Sem cobranças.
+Só com sinceridade.
+</p>
+
+<p>
+Independentemente da sua resposta, obrigado por todos os momentos que vivemos.
+Você marcou minha vida de um jeito que ninguém conseguiu marcar.
+</p>
+
+<h2 style="color:#ff2f6d;margin-top:20px;">
+Eu ainda gosto muito de você. ❤️
+</h2>
+
+</div>
+
+</div>
+
+<script>
+
+function mostrar(){
+document.getElementById("mensagem").style.display="block";
+}
+
+function coracoes(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(3+Math.random()*4)+"s";
+heart.style.fontSize=(15+Math.random()*25)+"px";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},7000);
+}
+
+setInterval(coracoes,250);
+
+</script>
+
+</body>
+</html>
